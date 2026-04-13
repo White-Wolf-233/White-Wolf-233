@@ -8,6 +8,7 @@
 An undergraduate at Sichuan University who likes messing around with python, c++, and random ideas.
 
 Into computer science, algorithms, and building small tools.  
+
 Still living, still learning, still debugging.
 
 📫e-mail: ykx_personal@163.com
@@ -22,6 +23,7 @@ Still living, still learning, still debugging.
 四川大学在读本科生，也是一个正在努力变强的蒟蒻。
 
 平时写点 Python、C++，对计算机、算法和一些小工具比较感兴趣。 
+
 生活不息，学习不止，debug不止。
 
 📫邮箱：ykx_personal@163.com
